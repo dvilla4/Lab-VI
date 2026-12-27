@@ -1,6 +1,9 @@
 
 ## Project Overview
 
+## URL
+https://dvilla4.github.io/lab6/ 
+
 This smart dashboard visualizes earthquake activity in Japan during September 2017. The application integrates an interactive Mapbox web map with coordinated dynamic charts built using C3.js.
 
 The dashboard demonstrates how spatial data and interactive visual analytics can be combined to enhance geographic understanding and user exploration.
